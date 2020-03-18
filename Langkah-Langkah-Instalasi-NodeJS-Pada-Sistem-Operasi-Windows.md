@@ -9,7 +9,7 @@
 ## Node.js pertama kali diciptakan dan diperkenalkan oleh Ryan Dahl, pada tahun 2009 sehingga JavaScript bisa digunakan sebagai bahasa pemrograman di sisi server, sekelas dengan PHP, ASP, C#, Ruby dan lain sebagainya. Ryan Dahl adalah seorang pengembang dari Joyent yang merupakan sebuah perusahaan perangkat lunak dan infrasturktur Cloud. Ia memiliki ketertarikan dengan penerapan single-threaded pada bahasa pemrograman sisi server dan akhirnya memilih JavaScript sebagai bahasa untuk Node, setelah sebelumnya mencoba menggunakan Haskell, Lua dan C.
 
 #  Ekosistem Pada Perangkat
-## Operating Sistem :windows 10 home single language 64-bit(10.0, Buil 17763)
+## Operating Sistem :windows 10 home single language 64-bit(10.0, Build 17763)
 
 
 #  Langkah Instalasi
