@@ -20,5 +20,5 @@
 
 # screenshot hasil instalasi 
 ## ![](https://user-images.githubusercontent.com/62318114/76924099-ecfe5580-6907-11ea-8f99-04dae332f29c.PNG)https://user-images.githubusercontent.com/62318114/76924099-ecfe5580-6907-11ea-8f99-04dae332f29c.PNG
-## ![](https://github.com/KukuhDwiC/Tekwebuad_1800016088/issues/2)https://github.com/KukuhDwiC/Tekwebuad_1800016088/issues/2
+## https://user-images.githubusercontent.com/62318114/76924727-d9ec8500-6909-11ea-8bd0-c970d3a9ed87.PNG
 
