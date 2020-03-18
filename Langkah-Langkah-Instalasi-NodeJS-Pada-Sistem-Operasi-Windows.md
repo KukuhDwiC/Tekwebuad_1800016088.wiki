@@ -1,4 +1,4 @@
-Hal Pertama Untuk Melakukan Instalasi NodeJS ialah liat pada Sistem Operasi yang anda gunakan, contoh yang saya gunakan saat ini ialah Windows 10 64Bit.
-Kemudian yang Kedua, membuka laman resmi dari NodeJS itu sendiri https://nodejs.org/download/.
-Lakukan Instalasi seperti biasa step by step, pada bagian Custom Setup anda harus berhenti sejenak untuk memahami bahwa Instalasi NodeJS akan otomatis Set Path NPM pada Environment variable windows.
-Langkah selanjutnya ialah mengecek Instalasi NodeJS dengan membuka CMD kemudian mengetikan perintah npm, apabila nomor versi muncul maka itu artinya nodejs dan npm sudah siap digunakan.
+## Hal Pertama Untuk Melakukan Instalasi NodeJS ialah liat pada Sistem Operasi yang anda gunakan, contoh yang saya gunakan saat ini ialah Windows 10 64Bit.
+## Kemudian yang Kedua, membuka laman resmi dari NodeJS itu sendiri https://nodejs.org/download/. Download sesuai OS yang anda gunakan
+## Lakukan Instalasi seperti biasa step by step, pada bagian Custom Setup anda harus berhenti sejenak untuk memahami bahwa Instalasi NodeJS akan otomatis Set Path NPM pada Environment variable windows.
+## Langkah selanjutnya ialah mengecek Instalasi NodeJS dengan membuka CMD kemudian mengetikan perintah npm, apabila nomor versi muncul maka itu artinya nodejs dan npm sudah siap digunakan.
