@@ -19,4 +19,5 @@
 ## * Langkah selanjutnya ialah mengecek Instalasi NodeJS dengan membuka CMD kemudian mengetikan perintah npm, apabila nomor versi muncul maka itu artinya nodejs dan npm sudah siap digunakan.
 
 # screenshot hasil instalasi 
+## ![](https://user-images.githubusercontent.com/62318114/76924099-ecfe5580-6907-11ea-8f99-04dae332f29c.PNG)https://user-images.githubusercontent.com/62318114/76924099-ecfe5580-6907-11ea-8f99-04dae332f29c.PNG
 
